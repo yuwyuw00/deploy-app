@@ -7,8 +7,9 @@ export default function Home() {
           world
         </h1>
         <p>hello</p>
-
       </main>
+      {process.env.test}
     </div>
   );
+  
 }
